@@ -19,7 +19,7 @@ O resumo do statsmodels também mostra que o modelo possuí resultados bons.
 
 ![Tabela de resultados statsmodels](assets/resultados%20estatisticos%20SARIMAX.jpg)
 
-Nos resultados de teste podemos perceber que o modelo performou muito bem e podemos concluir que a taxa de erro baixa faz sentido apenas ao observar o gráfico.
+Nos resultados de teste podemos perceber que o modelo performou muito bem e podemos concluir que a taxa de erro baixa faz sentido.
 
 ![Resultado Previsões SARIMAX](assets/Resultado%20previsoes%20SARIMAX.png)
 
